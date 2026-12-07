@@ -8,6 +8,10 @@
   2. Phạm Ngọc Hiếu (`24021113`) — Thành viên
   3. Phạm Thành Long (`24021149`) — Thành viên
 
+<p align="center">
+  <img src="docs/robot_3d_cad.png" alt="Mô hình 3D CAD Robot Baymax tự cân bằng" width="520">
+</p>
+
 ---
 
 ## 1. Tổng quan hệ thống
