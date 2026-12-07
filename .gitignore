@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.bak
+pid_cfg.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
